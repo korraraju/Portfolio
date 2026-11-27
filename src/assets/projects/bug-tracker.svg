@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17012c"/>
+      <stop offset="100%" stop-color="#0b0014"/>
+    </linearGradient>
+    <linearGradient id="acc5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9b30ff"/>
+      <stop offset="100%" stop-color="#ff5c8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg5)"/>
+  <rect x="74" y="56" width="492" height="248" rx="16" fill="#140326" stroke="#9b30ff" stroke-opacity="0.45"/>
+  <rect x="98" y="84" width="136" height="196" rx="10" fill="#1d0736" stroke="#9b30ff" stroke-opacity="0.3"/>
+  <rect x="252" y="84" width="136" height="196" rx="10" fill="#1d0736" stroke="#d938b8" stroke-opacity="0.35"/>
+  <rect x="406" y="84" width="136" height="196" rx="10" fill="#1d0736" stroke="#ff5c8a" stroke-opacity="0.4"/>
+  <text x="120" y="112" fill="#c77dff" font-family="sans-serif" font-size="12" font-weight="700">OPEN</text>
+  <text x="272" y="112" fill="#e77dff" font-family="sans-serif" font-size="12" font-weight="700">IN PROGRESS</text>
+  <text x="428" y="112" fill="#ff5c8a" font-family="sans-serif" font-size="12" font-weight="700">RESOLVED</text>
+  <rect x="112" y="130" width="108" height="44" rx="8" fill="#2a0d49"/>
+  <rect x="112" y="186" width="108" height="44" rx="8" fill="#2a0d49"/>
+  <rect x="266" y="130" width="108" height="44" rx="8" fill="#320c4e"/>
+  <rect x="420" y="130" width="108" height="44" rx="8" fill="url(#acc5)" fill-opacity="0.28"/>
+  <path d="M456 152 L468 164 L492 140" stroke="#ff5c8a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+

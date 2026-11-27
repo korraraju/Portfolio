@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17022c"/>
+      <stop offset="100%" stop-color="#0b0014"/>
+    </linearGradient>
+    <linearGradient id="acc1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9b30ff"/>
+      <stop offset="100%" stop-color="#ff5c8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg1)"/>
+  <circle cx="520" cy="70" r="130" fill="#9b30ff" fill-opacity="0.18"/>
+  <circle cx="130" cy="290" r="120" fill="#ff5c8a" fill-opacity="0.14"/>
+  <rect x="64" y="48" width="512" height="264" rx="18" fill="#1d0833" stroke="#9b30ff" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="88" y="76" width="170" height="208" rx="12" fill="#120322" stroke="#ff5c8a" stroke-opacity="0.35"/>
+  <circle cx="173" cy="148" r="36" stroke="url(#acc1)" stroke-width="4" fill="#9b30ff" fill-opacity="0.12"/>
+  <path d="M173 130V166M155 148H191" stroke="#ff5c8a" stroke-width="5" stroke-linecap="round"/>
+  <rect x="115" y="206" width="116" height="10" rx="5" fill="#c77dff" fill-opacity="0.45"/>
+  <rect x="128" y="228" width="90" height="8" rx="4" fill="#9384ad" fill-opacity="0.35"/>
+  <rect x="282" y="84" width="268" height="72" rx="12" fill="#120322" stroke="#9b30ff" stroke-opacity="0.3"/>
+  <polyline points="300,126 340,126 355,104 375,142 395,112 415,126 530,126" stroke="url(#acc1)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="282" y="174" width="126" height="108" rx="12" fill="#120322" stroke="#9b30ff" stroke-opacity="0.25"/>
+  <rect x="424" y="174" width="126" height="108" rx="12" fill="#120322" stroke="#ff5c8a" stroke-opacity="0.28"/>
+  <text x="302" y="218" fill="#fff" font-family="sans-serif" font-size="14" font-weight="700">SCREENING</text>
+  <text x="302" y="242" fill="#c77dff" font-family="sans-serif" font-size="12">AI Assisted</text>
+  <text x="444" y="218" fill="#fff" font-family="sans-serif" font-size="14" font-weight="700">WORKFLOW</text>
+  <text x="444" y="242" fill="#ff5c8a" font-family="sans-serif" font-size="12">Patient Care</text>
+</svg>
+

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1a0233"/>
+      <stop offset="100%" stop-color="#0b0014"/>
+    </linearGradient>
+    <linearGradient id="acc4" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9b30ff"/>
+      <stop offset="100%" stop-color="#ff5c8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg4)"/>
+  <ellipse cx="320" cy="252" rx="220" ry="30" fill="#9b30ff" fill-opacity="0.18"/>
+  <path d="M165 215 L205 150 L405 150 L465 190 L505 195 L515 225 L145 225 Z" fill="#21083d" stroke="url(#acc4)" stroke-width="3"/>
+  <path d="M220 158 L388 158 L425 186 L200 186 Z" fill="#9b30ff" fill-opacity="0.24"/>
+  <circle cx="220" cy="228" r="28" fill="#0b0014" stroke="#ff5c8a" stroke-width="5"/>
+  <circle cx="440" cy="228" r="28" fill="#0b0014" stroke="#9b30ff" stroke-width="5"/>
+  <rect x="84" y="54" width="235" height="58" rx="12" fill="#140326" stroke="#9b30ff" stroke-opacity="0.4"/>
+  <text x="104" y="88" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">CAR RENTAL SYSTEM</text>
+</svg>
+

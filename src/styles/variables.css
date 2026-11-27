@@ -1,0 +1,66 @@
+/* ==========================================================================
+   DESIGN SYSTEM VARIABLES
+   Centralized tokens for colors, gradients, spacing, typography, and glow.
+   ========================================================================== */
+
+:root {
+  /* Core Backgrounds */
+  --bg-primary: #0b0014;
+  --bg-secondary: #130024;
+  --bg-tertiary: #1a0030;
+  --bg-card: rgba(24, 6, 44, 0.58);
+  --bg-card-hover: rgba(34, 10, 62, 0.78);
+  --bg-glass-nav: rgba(11, 0, 20, 0.72);
+
+  /* Brand & Accent Colors */
+  --purple-neon: #9b30ff;
+  --magenta-neon: #d938b8;
+  --pink-coral: #ff5c8a;
+  --violet-soft: #c77dff;
+
+  /* Gradients */
+  --gradient-brand: linear-gradient(135deg, #9b30ff 0%, #d938b8 50%, #ff5c8a 100%);
+  --gradient-brand-horizontal: linear-gradient(90deg, #9b30ff 0%, #d938b8 52%, #ff5c8a 100%);
+  --gradient-surface: linear-gradient(180deg, #16002b 0%, #0b0014 55%, #120022 100%);
+  --gradient-border: linear-gradient(135deg, rgba(155, 48, 255, 0.55), rgba(255, 92, 138, 0.45));
+
+  /* Typography */
+  --font-heading: 'Sora', 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --text-primary: #ffffff;
+  --text-secondary: #c9bedb;
+  --text-muted: #9384ad;
+
+  /* Borders & Glassmorphism */
+  --border-glass: rgba(183, 120, 255, 0.18);
+  --border-glass-hover: rgba(255, 92, 138, 0.48);
+  --blur-glass: blur(16px);
+
+  /* Neon Glow Shadows */
+  --shadow-glow-sm: 0 0 18px rgba(155, 48, 255, 0.32);
+  --shadow-glow-md: 0 0 32px rgba(155, 48, 255, 0.35), 0 0 56px rgba(255, 92, 138, 0.18);
+  --shadow-glow-lg: 0 0 55px rgba(155, 48, 255, 0.48), 0 0 95px rgba(255, 92, 138, 0.25);
+  --shadow-card: 0 12px 40px rgba(4, 0, 12, 0.55);
+
+  /* Spacing Scale */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+
+  /* Layout & Radii */
+  --container-max: 1200px;
+  --nav-height: 76px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+
+  /* Transitions */
+  --transition-base: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --transition-slow: all 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+

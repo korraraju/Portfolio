@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#140028"/>
+      <stop offset="100%" stop-color="#0b0014"/>
+    </linearGradient>
+    <linearGradient id="acc3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9b30ff"/>
+      <stop offset="100%" stop-color="#ff5c8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg3)"/>
+  <circle cx="320" cy="180" r="145" stroke="#9b30ff" stroke-opacity="0.22" stroke-dasharray="8 8" stroke-width="2"/>
+  <circle cx="320" cy="180" r="95" stroke="#ff5c8a" stroke-opacity="0.28" stroke-width="1.5"/>
+  <path d="M110 245 Q320 95 530 145" stroke="url(#acc3)" stroke-width="3" stroke-dasharray="7 6" fill="none"/>
+  <circle cx="110" cy="245" r="7" fill="#9b30ff"/>
+  <circle cx="530" cy="145" r="7" fill="#ff5c8a"/>
+  <path d="M350 132 L386 122 L370 148 L398 164 L366 168 L356 196 L342 164 L310 162 L338 144 L328 118 Z" fill="url(#acc3)"/>
+  <rect x="190" y="255" width="260" height="54" rx="14" fill="#18052c" stroke="#9b30ff" stroke-opacity="0.4"/>
+  <text x="220" y="287" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">AIR NOVA  •  FLIGHT BOOKING</text>
+</svg>
+
